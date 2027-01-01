@@ -1,6 +1,36 @@
 [
   {
     "id": "fw_auto_001",
+    "title": "The Middle East freight premium: A new reality for container shipping in 2027",
+    "date": "2027-01-01",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "The Middle East freight premium: A new reality for container shipping in 2027?  Container News",
+    "source": "Container News",
+    "links": [
+      {
+        "label": "Container News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ0pqamJfQWhJaGJhQmNjcU54dGpQUVprSUpjWVhDNDFsdHZVc3JqRjhFZnlDaEM4SWJCR18yUVlSMndLUUd1cTlIRzRxTjBnZnRmM09QV3gwcXlic2VEY3VLQ3NzaUNzOTI4alhERU1KMm9RbWxWQkl3QzBwZUJ3MGZDRk9SSmZ4anJFYm5GMU52YUFKa2hMbG1rUHY2a3MtRjJ4Z0RmWQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_002",
+    "title": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor",
+    "date": "2026-12-31",
+    "route": "",
+    "mode": "Freightos周报",
+    "summary": "Freightos Weekly Update: US-CN truce extended to July, but frontloading still a factor  Container News",
+    "source": "Container News",
+    "links": [
+      {
+        "label": "Container News",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0RZV21naW5aS1Nabnk4czBIWDk1TVpINndTODNYVU51V0VCQm9aSDlLVGRJY0JOVm5wUEhKa05JdXlKTXp4TXNxV1cyRU1rTWxsZHZjUmJlTm55M2JWY0FVSVdsNjdKc1ZXY3pFNUNBamVYUjdmeDRGV0FTb29oSkhadlVqZHhaZERTcjY3MUNuaFFsUW16d2Y5cGpIT192NDFoMmxRSmhuZHVFQjhPZjRR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "fw_auto_003",
     "title": "Container Freight Rates Rise as Oversupply Risks Grow",
     "date": "2026-12-30",
     "route": "",
@@ -15,7 +45,7 @@
     ]
   },
   {
-    "id": "fw_auto_002",
+    "id": "fw_auto_004",
     "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
     "date": "2026-12-29",
     "route": "",
@@ -26,36 +56,6 @@
       {
         "label": "FreightWaves",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWVmMk4yS2NyQ2Nab0NvZXBwVk12Q19KM0lTSHB5SVZSenA5Z2FqQ0Y5MkFLa18wRVpsbXBwSnl2RlN5b1hlczdfblJTaWJCZmplcEZ1RW1PYUVuQVd0MUFYUHdIUk9QNVlPZmdmaGVTUDhMWGd0Qjd2cDZBVU1Sbkp5dWJ6M1hrX0hUUHpCN1V0T0FvdGdKVXg1QjdteFlPR215TWtKdzQ3M25Gb0xwZFRDclpxMEx0aHFsNm95V3BUM3p0dnRZLThCNWU?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_003",
-    "title": "Asia-Europe freight rates surge as global benchmarks extend gains",
-    "date": "2026-12-22",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Asia-Europe freight rates surge as global benchmarks extend gains  Container News",
-    "source": "Container News",
-    "links": [
-      {
-        "label": "Container News",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWpNMmVDRmFmNnJTcHNDNjV5dDk1ZlZEdDBGTXROUXFMNl9PODRRMTVKWnBWbnlTQ0xhMU9ZZVRSblNwRUxaOXV3V01VR05GQ2VVOW9LZVRBdGRDREx1SUNGOURjVk10ZWxRcmFLeVVPdTk5V1l2TVVlclpwOG5qWWFNcWdMOTBOWFNKSWhPRWlyT3Znb3pTSg?oc=5"
-      }
-    ]
-  },
-  {
-    "id": "fw_auto_004",
-    "title": "Container shipping costs surge to highest level since July",
-    "date": "2026-12-18",
-    "route": "",
-    "mode": "Freightos周报",
-    "summary": "Container shipping costs surge to highest level since July  InteriorDaily",
-    "source": "InteriorDaily",
-    "links": [
-      {
-        "label": "InteriorDaily",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkRLcm5DTUdUTmZRMTlaMmowUVcxNklpYjdOMjlmM2dOWUhKUktFWUY3M2VXR3ZlQkpURDQyblNGazhiYmplVnM0TU5lUC1VemxEaTZFbE5ObFduS1Z6N3ExVjdkR3hsNjZKNWFGWFUzSFByNTFySXRUM2RGNjAwQnJSZmh2eF9SVmJJV2VOcC1JLTMyUGdaTFFmNk9Xa2pET2h0WDU2VGs?oc=5"
       }
     ]
   },
@@ -106,16 +106,16 @@
   },
   {
     "id": "fw_auto_008",
-    "title": "Five Reputable China to USA Freight Forwarders in 2026: Advancing International Logistics Solutions",
-    "date": "2026-10-30",
+    "title": "Container freight rates remain under pressure as major benchmarks decline",
+    "date": "2026-11-16",
     "route": "",
     "mode": "Freightos周报",
-    "summary": "Five Reputable China to USA Freight Forwarders in 2026: Advancing International Logistics Solutions  The National Law Review",
-    "source": "The National Law Review",
+    "summary": "Container freight rates remain under pressure as major benchmarks decline  Container News",
+    "source": "Container News",
     "links": [
       {
-        "label": "The National Law Review",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONkJtamo0UEg0NFlDSzhFZnVUdThFRmRQampWYmZaUGRnTzdNdXVUQ1BGQnphU0ROMDdCdkxWclVja2xKU3Y3cDdSV3c3WDlRa0JTSkh6OUJreVV2QXdhd0NtZ1hvd2F0U3dsRVhFSXFHVld5ekVHbGVCLWFzMmpwYkZtbUdPYTNTTXUySU9kbXQzdmpldlBGdUtqN0VENnFPN3UtZVdxeUVjRWxtTEtnTFVB?oc=5"
+        "label": "Container News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHM3YzRUUVJnbHlVdE1iVHhCR2JhR0RKa2xBaTR1bGdtT212ZDBjQ2hkRFJLUnhSWTVQYjgwOXcyYUFyaTRqOF9pSk96VGxMcWtpWjdBVGJqU0I0ZC0wWjUtR3NvRTNxZV9WRmVlbU55RWV0THg0X0hhektlSFplNnphR3ZkcUwxdDBZajcyeXN4bWRGaEIxM3dTM3JHOXdiWC1z?oc=5"
       }
     ]
   }
